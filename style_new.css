@@ -1,0 +1,692 @@
+/* ==========================================
+   Happy Friendship Day
+   Premium Glass UI
+   ========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ff5f9e,#ff8fb8,#ffd2e1);
+    min-height:100vh;
+    overflow-x:hidden;
+    color:#fff;
+    position:relative;
+}
+
+/* Animated Background */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at 20% 20%,rgba(255,255,255,.15),transparent 30%),
+    radial-gradient(circle at 80% 30%,rgba(255,255,255,.12),transparent 25%),
+    radial-gradient(circle at 50% 80%,rgba(255,255,255,.15),transparent 35%);
+    animation:bgMove 12s linear infinite alternate;
+    z-index:-2;
+}
+
+@keyframes bgMove{
+
+0%{
+transform:scale(1) translateY(0);
+}
+
+100%{
+transform:scale(1.15) translateY(-30px);
+}
+
+}
+
+/* ==========================================
+Loading Screen
+========================================== */
+
+#loading-screen{
+    position:fixed;
+    inset:0;
+    background:linear-gradient(135deg,#ff4d88,#ff80ab);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+    transition:1s;
+}
+
+.loader-box{
+    width:320px;
+    text-align:center;
+}
+
+.loader-heart{
+    font-size:70px;
+    animation:heartBeat 1s infinite;
+}
+
+@keyframes heartBeat{
+
+0%,100%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.25);
+}
+
+}
+
+.loader-box h2{
+    margin-top:20px;
+    font-size:30px;
+    font-weight:700;
+}
+
+.loader-box p{
+    margin-top:10px;
+    opacity:.9;
+}
+
+.loading-bar{
+    margin-top:25px;
+    width:100%;
+    height:10px;
+    border-radius:50px;
+    background:rgba(255,255,255,.3);
+    overflow:hidden;
+}
+
+.loading-bar span{
+    display:block;
+    width:0%;
+    height:100%;
+    background:#fff;
+    animation:loading 3s linear forwards;
+}
+
+@keyframes loading{
+
+100%{
+width:100%;
+}
+
+}
+
+/* ==========================================
+Floating Hearts
+========================================== */
+
+#floating-hearts{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:1;
+}
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    color:#fff;
+    animation:floatHeart linear forwards;
+    opacity:.8;
+}
+
+@keyframes floatHeart{
+
+0%{
+transform:translateY(0) scale(.5);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh) rotate(360deg) scale(1.3);
+opacity:0;
+}
+
+}
+
+/* ==========================================
+Confetti
+========================================== */
+
+#confetti{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:2;
+}
+
+/* ==========================================
+Main Layout
+========================================== */
+
+#main-content{
+    width:100%;
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+    position:relative;
+    z-index:5;
+}
+
+.glass-card{
+    background:rgba(255,255,255,.16);
+    border:1px solid rgba(255,255,255,.3);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border-radius:28px;
+    padding:30px;
+    margin-bottom:28px;
+    box-shadow:
+    0 8px 30px rgba(0,0,0,.15),
+    inset 0 0 1px rgba(255,255,255,.5);
+    transition:.35s;
+}
+
+.glass-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 18px 40px rgba(0,0,0,.22);
+}
+
+/* ==========================================
+Hero Section
+========================================== */
+
+.hero-card{
+    text-align:center;
+}
+
+.top-icon{
+    font-size:55px;
+    margin-bottom:18px;
+    animation:heartBeat 1.2s infinite;
+}
+
+.hero-card h1{
+    font-size:42px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.hero-card h2{
+    font-size:28px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.friend-name{
+    color:#fff799;
+}
+
+.subtitle{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* ==========================================
+Password Section
+========================================== */
+
+#password-section{
+    text-align:center;
+}
+
+#password-section h2{
+    font-size:30px;
+    margin-bottom:12px;
+}
+
+#password-section p{
+    margin-bottom:18px;
+}
+
+.password-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.password-box input{
+    width:260px;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:50px;
+    background:rgba(255,255,255,.25);
+    color:#fff;
+    font-size:16px;
+}
+
+.password-box input::placeholder{
+    color:#eee;
+}
+
+.password-box button{
+    padding:15px 28px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    background:#ffffff;
+    color:#ff4f8a;
+    font-weight:700;
+    transition:.3s;
+}
+
+.password-box button:hover{
+    transform:scale(1.06);
+}
+
+#wrongPassword{
+    color:#ffe082;
+    font-weight:600;
+    margin-top:18px;
+}
+/* ==========================================
+   Surprise Section
+========================================== */
+
+#surprise-section{
+    display:none;
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+
+0%{
+opacity:0;
+transform:translateY(40px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* ==========================================
+Gift Box
+========================================== */
+
+#giftBox{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:30px;
+    cursor:pointer;
+}
+
+.gift{
+    width:170px;
+    height:170px;
+    position:relative;
+    transition:.8s;
+}
+
+.gift-body{
+    position:absolute;
+    bottom:0;
+    width:170px;
+    height:120px;
+    background:#ff4f8a;
+    border-radius:12px;
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+}
+
+.gift-lid{
+    position:absolute;
+    top:18px;
+    width:170px;
+    height:42px;
+    background:#ff76aa;
+    border-radius:10px;
+    transition:.8s;
+    z-index:3;
+}
+
+.gift-ribbon-v{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    width:18px;
+    height:170px;
+    background:#fff;
+    z-index:2;
+}
+
+.gift-ribbon-h{
+    position:absolute;
+    top:55px;
+    width:170px;
+    height:18px;
+    background:#fff;
+    z-index:2;
+}
+
+.gift.open .gift-lid{
+    transform:rotate(-25deg) translate(-30px,-50px);
+}
+
+.gift.open{
+    transform:scale(1.08);
+}
+
+/* ==========================================
+Typing Message
+========================================== */
+
+.message-card{
+    text-align:center;
+}
+
+#typingText{
+    margin-top:20px;
+    font-size:20px;
+    line-height:1.9;
+    min-height:170px;
+    white-space:pre-line;
+}
+
+/* ==========================================
+Signature
+========================================== */
+
+.signature-card{
+    text-align:center;
+}
+
+.signature-card h2{
+    font-size:30px;
+    margin-bottom:12px;
+}
+
+.signature-card h3{
+    font-size:22px;
+    font-weight:500;
+}
+
+.sender-name{
+    font-size:42px;
+    font-weight:700;
+    color:#fff799;
+    margin-top:12px;
+}
+
+/* ==========================================
+Buttons
+========================================== */
+
+.controls{
+    text-align:center;
+}
+
+.controls button{
+    padding:16px 34px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    background:#ffffff;
+    color:#ff4f8a;
+    font-size:17px;
+    font-weight:700;
+    transition:.35s;
+}
+
+.controls button:hover{
+    transform:translateY(-5px) scale(1.05);
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.controls i{
+    margin-right:8px;
+}
+
+/* ==========================================
+Footer
+========================================== */
+
+footer{
+    text-align:center;
+    padding:25px;
+}
+
+footer p{
+    font-size:18px;
+    font-weight:600;
+}
+
+/* ==========================================
+Responsive
+========================================== */
+
+@media(max-width:768px){
+
+.hero-card h1{
+font-size:32px;
+}
+
+.hero-card h2{
+font-size:24px;
+}
+
+.glass-card{
+padding:22px;
+}
+
+.password-box input{
+width:100%;
+}
+
+.password-box button{
+width:100%;
+}
+
+.gift{
+width:140px;
+height:140px;
+}
+
+.gift-body{
+width:140px;
+height:95px;
+}
+
+.gift-lid{
+width:140px;
+}
+
+.gift-ribbon-h{
+width:140px;
+}
+
+.gift-ribbon-v{
+height:140px;
+}
+
+#typingText{
+font-size:17px;
+}
+
+.sender-name{
+font-size:34px;
+}
+
+}
+
+@media(max-width:480px){
+
+.hero-card h1{
+font-size:28px;
+}
+
+.hero-card h2{
+font-size:20px;
+}
+
+.subtitle{
+font-size:16px;
+}
+
+.controls button{
+width:100%;
+}
+
+.loader-heart{
+font-size:60px;
+}
+
+.loader-box h2{
+font-size:24px;
+}
+
+}
+/* ==========================================
+Extra Premium Animations
+========================================== */
+
+.glass-card{
+    animation:cardFade .8s ease;
+}
+
+@keyframes cardFade{
+
+0%{
+opacity:0;
+transform:translateY(35px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+.glass-card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    border-radius:28px;
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.18),
+        transparent
+    );
+    transform:translateX(-100%);
+    transition:.8s;
+    pointer-events:none;
+}
+
+.glass-card:hover::before{
+    transform:translateX(100%);
+}
+
+.hero-card,
+.message-card,
+.signature-card,
+.controls{
+    position:relative;
+    overflow:hidden;
+}
+
+.top-icon{
+    animation:floatIcon 3s ease-in-out infinite;
+}
+
+@keyframes floatIcon{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+}
+
+.controls button{
+    position:relative;
+    overflow:hidden;
+}
+
+.controls button::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:60%;
+    height:100%;
+    background:rgba(255,255,255,.4);
+    transform:skewX(-25deg);
+    transition:.8s;
+}
+
+.controls button:hover::after{
+    left:150%;
+}
+
+
+    .sender-name{
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+
+0%{
+    text-shadow:0 0 8px rgba(255,255,255,.5);
+}
+
+100%{
+    text-shadow:
+        0 0 18px rgba(255,255,255,.9),
+        0 0 35px rgba(255,255,255,.6);
+}
+
+}
+#typingText::after{
+    content:"|";
+    animation: blink .8s infinite;
+}
+
+@keyframes blink{
+
+0%,50%{
+    opacity:1;
+}
+
+51%,100%{
+    opacity:0;
+}
+
+}
+
+footer{
+    opacity:.9;
+}
+
+footer:hover{
+    opacity:1;
+}
+
+html,
+body{
+    overflow-x:hidden;
+}
