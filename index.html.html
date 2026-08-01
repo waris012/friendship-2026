@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Friendship Day ❤️</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style_new.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- Loading Screen -->
+    <!-- ========================= -->
+    <div id="loading-screen">
+
+        <div class="loader-box">
+
+            <div class="loader-heart">
+                ❤️
+            </div>
+
+            <h2>Friendship Day</h2>
+
+            <p>Loading Beautiful Memories...</p>
+
+            <div class="loading-bar">
+                <span></span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Floating Hearts -->
+    <div id="floating-hearts"></div>
+
+
+    <!-- Confetti -->
+    <canvas id="confetti"></canvas>
+
+
+
+    <!-- ========================= -->
+    <!-- Background Music -->
+    <!-- ========================= -->
+    <audio id="bgMusic" loop>
+
+        <source src="music.mp3" type="audio/mpeg">
+
+    </audio>
+
+
+
+    <!-- ========================= -->
+    <!-- Main Container -->
+    <!-- ========================= -->
+
+    <main id="main-content">
+
+
+
+        <!-- ========================= -->
+        <!-- Hero Card -->
+        <!-- ========================= -->
+
+        <section class="glass-card hero-card">
+
+            <div class="top-icon">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <h1>
+                Happy Friendship Day
+            </h1>
+
+            <h2>
+                Dear
+                <span class="friend-name">
+                    Riya
+                </span>
+            </h2>
+
+            <p class="subtitle">
+
+                A small surprise made with lots of love and friendship.
+
+            </p>
+
+        </section>
+
+
+
+
+
+        <!-- ========================= -->
+        <!-- Password Box -->
+        <!-- ========================= -->
+
+        <section id="password-section" class="glass-card">
+
+            <h2>
+
+                <i class="fa-solid fa-lock"></i>
+
+                Enter Secret Password
+
+            </h2>
+
+            <p>
+
+                Type the password to unlock your Friendship Day surprise.
+
+            </p>
+
+            <div class="password-box">
+
+                <input
+                type="password"
+                id="passwordInput"
+                placeholder="Enter Password">
+
+                <button id="unlockBtn">
+
+                    Unlock
+
+                </button>
+
+            </div>
+
+            <p id="wrongPassword"></p>
+
+        </section>
+
+
+
+
+
+
+        <!-- ========================= -->
+        <!-- Surprise Section -->
+        <!-- ========================= -->
+
+        <section id="surprise-section">
+
+
+
+            <!-- Gift -->
+
+            <div class="glass-card">
+
+                <h2>
+
+                    🎁
+
+                    Special Gift
+
+                </h2>
+
+                <p>
+
+                    Tap the gift to open your surprise.
+
+                </p>
+
+                <div id="giftBox">
+
+                    <div class="gift">
+
+                        <div class="gift-lid"></div>
+
+                        <div class="gift-body"></div>
+
+                        <div class="gift-ribbon-v"></div>
+
+                        <div class="gift-ribbon-h"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <!-- Message -->
+
+            <div class="glass-card message-card">
+
+                <h2>
+
+                    💖
+
+                    Friendship Message
+
+                </h2>
+
+                <div id="typingText"></div>
+
+            </div>
+
+
+
+
+
+            <!-- Signature -->
+
+            <div class="glass-card signature-card">
+
+                <h2>
+
+                    With Lots of Love
+
+                </h2>
+
+                <h3>
+
+                    From
+
+                </h3>
+
+                <div class="sender-name">
+
+                    Waris
+
+                </div>
+
+            </div>
+
+
+
+
+
+
+            <!-- Music Button -->
+
+            <div class="glass-card controls">
+
+                <button id="musicBtn">
+
+                    <i class="fa-solid fa-music"></i>
+
+                    Play Music
+
+                </button>
+
+            </div>
+
+
+
+
+
+
+            <!-- Replay Button -->
+
+            <div class="glass-card controls">
+
+                <button id="replayBtn">
+
+                    <i class="fa-solid fa-rotate-right"></i>
+
+                    Replay Surprise
+
+                </button>
+
+            </div>
+
+
+
+
+        </section>
+
+
+
+
+
+
+        <!-- Footer -->
+
+        <footer>
+
+            <p>
+
+                Happy Friendship Day ❤️
+
+            </p>
+
+        </footer>
+
+
+
+    </main>
+
+
+
+    <!-- JavaScript -->
+
+    <script src="script_new.js"></script>
+
+</body>
+</html>
